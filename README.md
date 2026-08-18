@@ -1,3 +1,5 @@
+
+
 # Archon: A Unified Multimodal Model for Holistic Digital Human Generation
 
 ### [Project Page](https://zju3dv.github.io/archon/) | [Paper](https://arxiv.org/abs/2605.30311) | [Video](https://www.youtube.com/watch?v=9h2_L9E2KjE)
@@ -34,7 +36,7 @@ The public re-implementation will use open-sourced models as backbones and publi
 - [ ] Release training and data-processing scripts for the public-data pipeline once the core paths are validated.
 - [ ] Release evaluation and reproduction documentation, followed by full training recipes where they are reproducible and supportable.
 
-Weclome to discuss if you are also interested in details and reproduction.
+Welcome to discuss if you are also interested in details and reproduction.
 
 ## Citation
 
